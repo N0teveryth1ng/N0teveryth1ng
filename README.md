@@ -1,4 +1,8 @@
-<img width="1200" height="400" alt="banner-green-v2" src="https://github.com/user-attachments/assets/81b4c371-d408-474d-bd62-cd9629c80054" />
+<img width="2400" height="800" alt="banner-a-volcano" src="https://github.com/user-attachments/assets/bc4ae753-9a00-41fe-8b1d-eae5e0e6d670" />
+
+
+
+
 
 
 <div align="center">
