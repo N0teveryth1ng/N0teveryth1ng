@@ -1,4 +1,6 @@
-<img width="2400" height="800" alt="banner-a-volcano" src="https://github.com/user-attachments/assets/bc4ae753-9a00-41fe-8b1d-eae5e0e6d670" />
+<img width="735" height="405" alt="download (38)" src="https://github.com/user-attachments/assets/b7b65b10-3722-4b89-843a-1510cc3ef3ce" />
+
+
 
 
 
